@@ -1,10 +1,11 @@
 {
   "name": "@spqw/skill",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Publish CLI tools to Homebrew and mise via GitHub releases",
   "main": "dist/index.js",
   "bin": {
-    "skill": "./dist/cli.js"
+    "publish-homebrew": "./dist/publish-homebrew.js",
+    "publish-mise": "./dist/publish-mise.js"
   },
   "scripts": {
     "build": "tsc",
