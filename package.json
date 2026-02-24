@@ -1,6 +1,6 @@
 {
-  "name": "@spqw/skill",
-  "version": "1.1.0",
+  "name": "@spqw/skill-publish-package",
+  "version": "1.2.0",
   "description": "Publish CLI tools to Homebrew and mise via GitHub releases",
   "main": "dist/index.js",
   "bin": {
