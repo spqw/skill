@@ -1,0 +1,29 @@
+{
+  "name": "@spqw/skill",
+  "version": "1.0.0",
+  "description": "Publish CLI tools to Homebrew and mise via GitHub releases",
+  "main": "dist/index.js",
+  "bin": {
+    "skill": "./dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "files": [
+    "dist"
+  ],
+  "keywords": [
+    "homebrew",
+    "mise",
+    "asdf",
+    "publish",
+    "release",
+    "cli"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "20.19.33",
+    "typescript": "5.9.3"
+  }
+}
